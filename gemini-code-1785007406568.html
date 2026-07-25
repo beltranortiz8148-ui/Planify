@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planify - Organiza tu día, alcanza tus metas</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      color: #333;
+      line-height: 1.6;
+      background-color: #f9fafb;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 5%;
+      background: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .logo img {
+      height: 40px;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4rem 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      padding-right: 2rem;
+    }
+    .hero-text h1 {
+      font-size: 2.5rem;
+      color: #111827;
+      margin-bottom: 1rem;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      color: #4b5563;
+      margin-bottom: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #4F46E5;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+    }
+    .features {
+      background: white;
+      padding: 4rem 5%;
+      text-align: center;
+    }
+    .features h2 {
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      padding: 1.5rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: #4F46E5;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="images/logo.svg" alt="Planify Logo">
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Toma el control de tu tiempo con Planify</h1>
+        <p>La herramienta sencilla e intuitiva para gestionar tus tareas diarias, organizar proyectos y mantener tu productividad al máximo sin complicaciones.</p>
+        <a href="#" class="btn">Comenzar gratis</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.svg" alt="Vista previa de Planify">
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>¿Por qué elegir Planify?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Gestión Ágil</h3>
+          <p>Crea listas de tareas y prioriza tus pendientes en cuestión de segundos.</p>
+        </div>
+        <div class="card">
+          <h3>Recordatorios</h3>
+          <p>Notificaciones inteligentes para que nunca olvides una entrega importante.</p>
+        </div>
+        <div class="card">
+          <h3>Sincronización</h3>
+          <p>Accede a tus planes desde cualquier dispositivo, en todo momento.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Planify. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
